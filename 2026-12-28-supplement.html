@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Feed · 2026-12-28 補充</title>
+  <style>
+    :root { --accent: #2563eb; --bg: #fafafa; --card: #fff; --text: #1a1a1a; --meta: #6b7280; --line: #e5e7eb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; padding: 1rem; }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 1.45rem; margin: 1.5rem 0 1rem; color: var(--accent); }
+    p.meta { font-size: 0.85rem; color: var(--meta); margin: 0.2rem 0; }
+    article.story { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; margin: 0 0 1rem; }
+    article.story h3 { font-size: 1.08rem; line-height: 1.5; margin-bottom: 0.25rem; }
+    article.story h3 a { color: var(--text); text-decoration: none; }
+    article.story h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .orig { font-size: 0.85rem; color: var(--meta); margin-bottom: 0.35rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; font-size: 0.8rem; color: var(--meta); margin-bottom: 0.55rem; }
+    .meta .src { font-weight: 600; color: var(--text); }
+    .meta a { color: var(--accent); text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
+    article.story p { font-size: 0.97rem; }
+    .nav { margin: 1rem 0 1.5rem; font-size: 0.85rem; }
+    .nav a { color: var(--accent); margin-right: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav"><a href="index.html">← 首頁</a> <a href="supplement.html">補充來源索引</a></div>
+    <h1>補充來源 - 2026-12-28</h1>
+    <p class="meta">本機版 2026-12-28 三個 section 檔案已產生（AI 20 則、串流 6 則、音樂 9 則），以下 5 則為補充來源過去 24 小時內、本機版未收錄的消息，arXiv 為最新公告批次（2026-12-24 投稿，昨天補充已收同批另外 3 篇）。Anthropic、Meta AI 與 NVIDIA Developer Blog 過去 24 小時無新發布，INSIDE 最新 AI 文章停在 2026-12-26，Reddit r/artificial 無符合條件的討論。</p>
+<article class="story">
+<h3><a href="https://huggingface.co/microsoft/MoGe-4D" target="_blank" rel="noopener">Microsoft 發布 MoGe-4D 權重，12.7 億參數模型由影片重建動態 3D 場景</a></h3>
+<div class="orig">MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking</div>
+<div class="meta"><span class="src">Microsoft AI</span><span>2026-12-27</span></div>
+<p>Microsoft 在 12 月 27 日把 MoGe-4D 權重放上 Hugging Face，發布版本以 DINOv2 初始化編碼器，參數約 12.7 億，權重約 2.5 GB，採 CC BY-NC 4.0 授權，不開放商業使用。MoGe-4D 由 RGB 影片或無序影像集合估計真實尺度的 3D 場景、相機參數與密集點軌跡，論文在六項合成與真實基準的綜合世界空間 3D 追蹤分數為 77.22。模型卡未列安裝步驟與硬體需求，專案頁把程式碼與 RigIDTrack 資料列為合規審查中，未公布日期。</p>
+</article>
+<article class="story">
+<h3><a href="https://www.ithome.com.tw/news/181538" target="_blank" rel="noopener">開放安全 AI 聯盟公布多項成果，BrowseSafe++ 以 38,675 組網頁配對測提示注入</a></h3>
+<div class="orig">開放安全AI聯盟公布多項技術成果，聚焦AI安全評測與防護</div>
+<div class="meta"><span class="src">iThome</span><span>2026-12-28</span></div>
+<p>Linux 基金會公布開放安全 AI 聯盟成員的技術成果，涵蓋 AI 安全評測、代理安全管理與執行環境防護。Nvidia 與微軟共同維護 Model Risk Bench，彙整模型風險評測方法與後訓練降風險措施；Perplexity 的 BrowseSafe++ 以 38,675 組含惡意指令與移除指令的網頁配對，評估瀏覽器代理抵抗間接提示注入的能力，受測模型都曾正確辨識注入，卻在執行任務時照惡意指令行動。Keycard、Docker 與 Snyk 提出 35 項控制措施的 Agent Baseline 草案，思科與 OpenAI 的 Shirudo 用 eBPF 讓代理產生並測試 Linux 暫時性防護程式碼，防護程式碼須通過驗證並加數位簽章。</p>
+</article>
+<article class="story">
+<h3><a href="https://arxiv.org/html/2612.41450" target="_blank" rel="noopener">RSIBench 讓代理修改自身 harness，Claude Opus 5 保留任務分數提高 8.33 個百分點</a></h3>
+<div class="orig">RSIBench: Can AI Agents Improve Their Own Harnesses?</div>
+<div class="meta"><span class="src">arXiv cs.CL</span><span>2026-12-24 投稿</span></div>
+<p>研究團隊提出 RSIBench，模型權重固定，代理依訓練任務軌跡修改開源 Pi harness 的 18 個可編輯部分，修改提高訓練表現才保留，最後以未參與選擇的保留任務評分。評測涵蓋七個模型與終端、環境學習、軟體工程、科學四個領域共 100 項任務，Claude Opus 5 的保留任務分數提高 8.33 個百分點，四個領域都有進步。GPT-5.5 整體只提高 0.55 個百分點，科學保留任務下降 8.33 個百分點，跨領域遷移依來源與目標組合而異。</p>
+</article>
+<article class="story">
+<h3><a href="https://arxiv.org/abs/2612.40825v1" target="_blank" rel="noopener">TVSA 只用文字訓練視覺安全對齊，攻擊成功率降到 0.34% 至 1.37%</a></h3>
+<div class="orig">Are Images Necessary for Visual Safety Alignment?</div>
+<div class="meta"><span class="src">arXiv cs.AI</span><span>2026-12-24 投稿</span></div>
+<p>研究團隊提出 Text-based Visual Safety Alignment（TVSA），安全資訊保留在文字中，訓練資料格式對齊視覺安全查詢，不使用安全訓練影像，也不加模態橋接機制。研究發現文字描述安全條件比影像可靠，查詢格式差距對表示的影響大於模態差距。TVSA 在三個視覺語言模型家族與四項視覺基準上，把攻擊成功率由 8.59% 至 35.05% 降到 0.34% 至 1.37%，風險只出現在影像時安全率為 91.79% 至 92.90%。</p>
+</article>
+<article class="story">
+<h3><a href="https://arxiv.org/abs/2612.40227" target="_blank" rel="noopener">ACE 以程式執行取代多數決標籤，七項數學與三項一般推理基準平均最佳</a></h3>
+<div class="orig">Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution</div>
+<div class="meta"><span class="src">arXiv cs.CL</span><span>2026-12-24 投稿</span></div>
+<p>研究團隊提出 Anchored Co-Evolution（ACE），自演化推理不再用解題模型的多數決當偽標籤，改由凍結的 Coder 為每道生成題目寫程式，以執行結果建立驗證標籤。同一支程式同時用於中間推理步驟加權與課程多樣性，不增加查詢成本。ACE 在四個骨幹模型上，七項數學基準與三項一般推理基準的平均準確率最高，多輪訓練穩定提高，未出現訓練崩塌。</p>
+</article>
+  </div>
+</body>
+</html>
