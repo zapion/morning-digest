@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>每日科技新聞</title>
+    <link>https://zapion.github.io/morning-digest/</link>
+    <atom:link href="https://zapion.github.io/morning-digest/podcast.xml" rel="self" type="application/rss+xml"/>
+    <description>每天約五分鐘的 AI、串流與音樂新聞。由 AI 根據各家媒體的報導摘要撰稿與配音，觀點也由 AI 撰寫，細節請以原文為準。</description>
+    <language>zh-tw</language>
+    <itunes:author>News Feed</itunes:author>
+    <itunes:image href="https://zapion.github.io/morning-digest/podcast-cover.jpg"/>
+    <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>12/29（二）每日科技新聞</title>
+      <description>今天這些 AI 新聞，其實都圍繞著同一條線：AI 正在從「會不會做」走向「能不能上路、能不能被管、能不能被信任」。而且你會發現，從政府管制、平台規則，到資安與商業模式，大家都在搶著補漏洞。 新聞原文：https://zapion.github.io/morning-digest/</description>
+      <enclosure url="https://zapion.github.io/morning-digest/2026-12-29-podcast.m4a" length="2812153" type="audio/x-m4a"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 16:58:09 +0800</pubDate>
+      <itunes:duration>318</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
