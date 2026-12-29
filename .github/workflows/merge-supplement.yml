@@ -1,0 +1,36 @@
+# Puts the supplement stories into the same day's AI page, after either of them is published.
+# Pushes made with GITHUB_TOKEN do not start workflows, so there is no loop.
+name: merge-supplement
+
+on:
+  push:
+    branches: [main]
+    paths: ["*-supplement.html", "*-ai-news-*.html", ".github/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-supplement
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main  # the newest pages, also when this run had to wait
+      - name: Test
+        run: python3 .github/test_merge_supplement.py
+      - name: Merge
+        run: |
+          python3 .github/merge_supplement.py
+          git diff --quiet && { echo "Nothing to merge."; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Merge supplement into the AI page"
+          git pull -q --rebase
+          git push -q
