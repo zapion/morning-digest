@@ -17,11 +17,18 @@
     .empty { color: #9ca3af; font-size: 0.9rem; }
     .sub { font-size: 0.8rem; color: #9ca3af; margin-top: 2rem; }
     .trends { margin: -0.75rem 0 1.25rem; font-size: 0.95rem; }
+    .podcast { margin-bottom: 1.25rem; font-size: 0.95rem; }
+    .podcast .player { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+    .podcast details { margin-top: 0.5rem; }
+    .podcast summary { cursor: pointer; color: #6b7280; font-size: 0.85rem; }
+    .podcast ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+    .podcast audio { flex: 1 1 240px; max-width: 480px; height: 40px; }
   </style>
 </head>
 <body>
   <h1>📡 News Feed</h1>
   <p class="trends"><a href="trends.html">📈 趨勢：故事線生命週期與領先訊號</a></p>
+  
   <div class="columns">
     <section class="column">
       <h2>🤖 AI</h2>
