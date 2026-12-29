@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>12/30（三）每日科技新聞</title>
+      <description>今天這組新聞，主線很清楚：AI 進入更嚴格的安全、商業與監管檢驗。從程式碼外洩、隱私爭議，到華爾街和國會怎麼看 AI，幾乎每一條都在說同一件事，AI 不再只是拚速度，還要拚風險控管。 新聞原文：https://zapion.github.io/morning-digest/</description>
+      <enclosure url="https://zapion.github.io/morning-digest/2026-12-30-podcast.m4a" length="2397944" type="audio/x-m4a"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:23:43 +0800</pubDate>
+      <itunes:duration>274</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/29（二）每日科技新聞</title>
       <description>今天這些 AI 新聞，其實都圍繞著同一條線：AI 正在從「會不會做」走向「能不能上路、能不能被管、能不能被信任」。而且你會發現，從政府管制、平台規則，到資安與商業模式，大家都在搶著補漏洞。 新聞原文：https://zapion.github.io/morning-digest/</description>
       <enclosure url="https://zapion.github.io/morning-digest/2026-12-29-podcast.m4a" length="2812153" type="audio/x-m4a"/>
