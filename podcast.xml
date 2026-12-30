@@ -4,13 +4,22 @@
     <title>每日科技新聞</title>
     <link>https://zapion.github.io/morning-digest/</link>
     <atom:link href="https://zapion.github.io/morning-digest/podcast.xml" rel="self" type="application/rss+xml"/>
-    <description>每天約五分鐘的 AI、串流與音樂新聞。由 AI 根據各家媒體的報導摘要撰稿與配音，觀點也由 AI 撰寫，細節請以原文為準。</description>
+    <description>每天十多分鐘的 AI、串流與音樂新聞。由 AI 根據各家媒體的報導撰稿與配音，觀點也由 AI 撰寫，細節請以原文為準。</description>
     <language>zh-tw</language>
     <itunes:author>News Feed</itunes:author>
     <itunes:image href="https://zapion.github.io/morning-digest/podcast-cover.jpg"/>
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>12/31（四）每日科技新聞</title>
+      <description>今天先看 Google 把 Gemini 4 程式碼外洩通報成重大資安事件，並與 FBI 合作調查；接著聊 Anthropic 因 Claude Desktop 祕密測試引爆的隱私反彈；第三個重點，則是 Oracle 擬為 OpenAI 自研晶片鋪路，可能牽動整個 AI 算力版圖。 新聞原文：https://zapion.github.io/morning-digest/</description>
+      <enclosure url="https://zapion.github.io/morning-digest/2026-12-31-podcast.m4a" length="6759375" type="audio/x-m4a"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:25:59 +0800</pubDate>
+      <itunes:duration>808</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/30（三）每日科技新聞</title>
       <description>今天這組新聞，主線很清楚：AI 進入更嚴格的安全、商業與監管檢驗。從程式碼外洩、隱私爭議，到華爾街和國會怎麼看 AI，幾乎每一條都在說同一件事，AI 不再只是拚速度，還要拚風險控管。 新聞原文：https://zapion.github.io/morning-digest/</description>
