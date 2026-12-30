@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Feed · 2026-12-31 補充</title>
+  <style>
+    :root { --accent: #2563eb; --bg: #fafafa; --card: #fff; --text: #1a1a1a; --meta: #6b7280; --line: #e5e7eb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; padding: 1rem; }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 1.45rem; margin: 1.5rem 0 1rem; color: var(--accent); }
+    p.meta { font-size: 0.85rem; color: var(--meta); margin: 0.2rem 0; }
+    article.story { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; margin: 0 0 1rem; }
+    article.story h3 { font-size: 1.08rem; line-height: 1.5; margin-bottom: 0.25rem; }
+    article.story h3 a { color: var(--text); text-decoration: none; }
+    article.story h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .orig { font-size: 0.85rem; color: var(--meta); margin-bottom: 0.35rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; font-size: 0.8rem; color: var(--meta); margin-bottom: 0.55rem; }
+    .meta .src { font-weight: 600; color: var(--text); }
+    .meta a { color: var(--accent); text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
+    article.story p { font-size: 0.97rem; }
+    .nav { margin: 1rem 0 1.5rem; font-size: 0.85rem; }
+    .nav a { color: var(--accent); margin-right: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav"><a href="index.html">← 首頁</a> <a href="supplement.html">補充來源索引</a></div>
+    <h1>補充來源 - 2026-12-31</h1>
+    <p class="meta">收錄 7 則。Anthropic、Meta AI、NVIDIA Developer Blog、Microsoft AI Blog、INSIDE 與 Reddit r/artificial 過去 24 小時沒有符合條件的新消息。讀取失敗的來源：Billboard Canada（改讀轉述該報導的 Prompted Music 原文）。</p>
+<article class="story">
+<h3><a href="https://www.ithome.com.tw/news/181796" target="_blank" rel="noopener">AI 代理人找出 glibc 潛藏 26 年的漏洞，本機使用者可免密碼取得 Linux 最高權限</a></h3>
+<div class="orig">AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限</div>
+<div class="meta"><span class="src">iThome</span><span>2026-12-30</span></div>
+<p>美國 AI 資安新創 Wakefield 12 月 29 日揭露，旗下 AI 代理人在 Debian 12 測試 su 指令時，發現 glibc 格式化字串漏洞，本機低權限使用者可在輸入密碼前取得 root 權限。研究團隊約 2 小時內完成利用，AI 代理人撰寫利用程式的成本僅數美分，攻擊也在 Ubuntu、RHEL、Fedora 等發行版重現。glibc 團隊已於 12 月 8 日釋出修補，Wakefield 表示多數系統仍未更新。</p>
+</article>
+<article class="story">
+<h3><a href="https://www.ithome.com.tw/news/181671" target="_blank" rel="noopener">Cohere 與 Aleph Alpha 完成合併，擴大歐洲主權 AI 業務</a></h3>
+<div class="orig">Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展</div>
+<div class="meta"><span class="src">iThome</span><span>2026-12-30</span></div>
+<p>加拿大 AI 模型業者 Cohere 與德國 AI 業者 Aleph Alpha 宣布完成合併，之後統一以 Cohere 品牌營運。合併結合 Cohere 的企業 AI 平臺與安全部署能力，以及 Aleph Alpha 服務歐洲公部門與高度監管產業的經驗，擴大主權 AI 業務。政府與企業可在雲端、虛擬私有雲、企業內部及與外部網路完全隔離的環境部署 AI 系統，重點領域包括金融、電信、製造、醫療與能源。</p>
+</article>
+<article class="story">
+<h3><a href="https://www.ithome.com.tw/news/181815" target="_blank" rel="noopener">Telegram 語音辨識模型 TinyASR 改採 Apache 2.0，支援手機離線轉錄與繁體中文</a></h3>
+<div class="orig">Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄</div>
+<div class="meta"><span class="src">iThome</span><span>2026-12-30</span></div>
+<p>Telegram 12 月 29 日將語音辨識程式庫與模型 TinyASR 的授權由 GPLv3 改為 Apache 2.0，開發人員可整合至專有軟體，不必公開整套應用程式原始碼。TinyASR 支援 75 種語言與書寫變體，下載模型後可在手機離線將語音轉為文字，支援繁體與簡體中文的模型壓縮後為 35.5 MiB。模型支援串流辨識，說話時即時顯示文字，錄音結束後再做第二輪辨識。</p>
+</article>
+<article class="story">
+<h3><a href="https://www.promptedmusic.com/news/bbno-ai-music-filter-petition/" target="_blank" rel="noopener">饒舌歌手 bbno$ 發起請願，要求 Spotify、Apple Music 與 YouTube Music 加入 AI 音樂關閉開關</a></h3>
+<div class="orig">bbno$ asks Spotify, Apple Music and YouTube Music for an AI music off switch</div>
+<div class="meta"><span class="src">Prompted Music</span><span>2026-12-30</span></div>
+<p>據 Billboard Canada 報導，加拿大饒舌歌手 bbno$ 12 月 29 日發起請願，要求 Spotify、Apple Music 與 YouTube Music 加入個人設定，讓聽眾關閉 AI 歌曲與 AI 藝人。開啟後，AI 音樂將從推薦、播放清單、電臺、自動播放與搜尋中移除。請願在不到 2 小時內超過 9,000 人連署，12 月 30 日上午已超過 32,000 人，三家服務尚未公開回應。</p>
+</article>
+<article class="story">
+<h3><a href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026" target="_blank" rel="noopener">Spotify 前 18 大 AI 藝人月聽眾半年減少 66%，由 1,430 萬降至 490 萬</a></h3>
+<div class="orig">The AI artist crash: Spotify’s biggest AI acts lost 66% of their listeners in six months</div>
+<div class="meta"><span class="src">Soulless Music</span><span>2026-12-30</span></div>
+<p>Soulless Music 追蹤 Spotify 上 18 個最大的 AI 藝人，月聽眾合計由 6 月 29 日的 1,430 萬降至 12 月 30 日的 490 萬，半年減少 66%。跌幅最大的是 V A E L O R A，減少 87%，只有 Enlly Blue 成長 30%。作者指出，數字本身不能說明原因，時間點與 Spotify 移出逾 5,000 萬首垃圾歌曲、Deezer 與 Tidal 收緊 AI 音樂規則接近。</p>
+</article>
+<article class="story">
+<h3><a href="https://arxiv.org/abs/2612.45484" target="_blank" rel="noopener">論文以三階段路由處理上千個子代理，小模型以 10% 成本達到大模型水準</a></h3>
+<div class="orig">How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System</div>
+<div class="meta"><span class="src">arXiv cs.AI</span><span>2026-12-28</span></div>
+<p>論文處理多代理系統中子代理數量增加後，路由成為瓶頸的問題。作者提出不需訓練的三階段方法，依序以語意搜尋、交叉編碼器重新排序與語言模型做最後選擇，全部使用現成模型。在 AWS Support 實際流量整理出的 1,200 多個子代理資料集上，較小的 Haiku 4.5 路由表現達到 Opus 4.8 水準，成本只有 Opus 模型的 10%。</p>
+</article>
+<article class="story">
+<h3><a href="https://arxiv.org/abs/2612.46157" target="_blank" rel="noopener">VISPO 訓練代理驗證器查核多模態推理步驟，減少幻覺傳播</a></h3>
+<div class="orig">VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning</div>
+<div class="meta"><span class="src">arXiv cs.AI</span><span>2026-12-29</span></div>
+<p>論文處理多模態語言模型推理時，中間步驟缺少可靠查核訊號，錯誤容易一路傳播的問題。作者提出 VISPO，訓練一個代理驗證器，透過工具互動取得證據，將推理步驟分為支持、證據不足與矛盾三種狀態，並產生查核說明。延伸的 VISPO-R 在 Qwen3-VL 骨幹上，數學推理與幻覺基準平均相對改善 13.6% 與 10.3%。</p>
+</article>
+  </div>
+</body>
+</html>
