@@ -11,6 +11,15 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>1/1（五）ZPaul AI 科技早報</title>
+      <description>今天先看三件很大條的事：美國政府直接點名哪些加密技術最怕被 AI 破解，企業得加快換到後量子密碼；再來是 Anthropic 擋下一波入侵，把前沿模型資安拉到最高警戒；最後聊 Meta 超大 AI 資料中心帶來的電力與基礎設施壓力。 本集由 AI 撰稿，主持人的聲音由 AI 合成。新聞原文：https://zapion.github.io/morning-digest/</description>
+      <enclosure url="https://zapion.github.io/morning-digest/2027-01-01-podcast.m4a" length="6660130" type="audio/x-m4a"/>
+      <guid isPermaLink="false">morning-podcast-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:26:07 +0800</pubDate>
+      <itunes:duration>792</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/31（四）ZPaul AI 科技早報</title>
       <description>今天先看 Google 把 Gemini 4 程式碼外洩通報成重大資安事件，並與 FBI 合作調查；接著聊 Anthropic 因 Claude Desktop 祕密測試引爆的隱私反彈；第三個重點，則是 Oracle 擬為 OpenAI 自研晶片鋪路，可能牽動整個 AI 算力版圖。 本集由 AI 撰稿，主持人的聲音由 AI 合成。新聞原文：https://zapion.github.io/morning-digest/</description>
       <enclosure url="https://zapion.github.io/morning-digest/2026-12-31-podcast.m4a" length="6759375" type="audio/x-m4a"/>
