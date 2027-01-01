@@ -11,6 +11,15 @@
     <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>1/2（六）ZPaul AI 科技早報</title>
+      <description>今天先看台灣最直接的大事：賴清德宣布未來十年砸千億美元衝主權 AI；接著聊紐約 AI 安全法正式上路，連 OpenAI、Google 都得 72 小時內通報重大事故；第三個重點是 Anthropic 認了 Claude 把聊天標題和定位資料誤傳第三方兩年多，AI 隱私警報再升級。 本集由 AI 撰稿，主持人的聲音由 AI 合成。新聞原文：https://zapion.github.io/morning-digest/</description>
+      <enclosure url="https://zapion.github.io/morning-digest/2027-01-02-podcast.m4a" length="6646131" type="audio/x-m4a"/>
+      <guid isPermaLink="false">morning-podcast-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:25:15 +0800</pubDate>
+      <itunes:duration>794</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1/1（五）ZPaul AI 科技早報</title>
       <description>今天先看三件很大條的事：美國政府直接點名哪些加密技術最怕被 AI 破解，企業得加快換到後量子密碼；再來是 Anthropic 擋下一波入侵，把前沿模型資安拉到最高警戒；最後聊 Meta 超大 AI 資料中心帶來的電力與基礎設施壓力。 本集由 AI 撰稿，主持人的聲音由 AI 合成。新聞原文：https://zapion.github.io/morning-digest/</description>
       <enclosure url="https://zapion.github.io/morning-digest/2027-01-01-podcast.m4a" length="6660130" type="audio/x-m4a"/>
