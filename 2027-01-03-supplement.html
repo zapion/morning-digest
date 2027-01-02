@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Feed · 2027-01-03 補充</title>
+  <style>
+    :root { --accent: #2563eb; --bg: #fafafa; --card: #fff; --text: #1a1a1a; --meta: #6b7280; --line: #e5e7eb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.75; padding: 1rem; }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 1.45rem; margin: 1.5rem 0 1rem; color: var(--accent); }
+    p.meta { font-size: 0.85rem; color: var(--meta); margin: 0.2rem 0; }
+    article.story { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; margin: 0 0 1rem; }
+    article.story h3 { font-size: 1.08rem; line-height: 1.5; margin-bottom: 0.25rem; }
+    article.story h3 a { color: var(--text); text-decoration: none; }
+    article.story h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .orig { font-size: 0.85rem; color: var(--meta); margin-bottom: 0.35rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; font-size: 0.8rem; color: var(--meta); margin-bottom: 0.55rem; }
+    .meta .src { font-weight: 600; color: var(--text); }
+    .meta a { color: var(--accent); text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
+    article.story p { font-size: 0.97rem; }
+    .nav { margin: 1rem 0 1.5rem; font-size: 0.85rem; }
+    .nav a { color: var(--accent); margin-right: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav"><a href="index.html">← 首頁</a> <a href="supplement.html">補充來源索引</a></div>
+    <h1>補充來源 - 2027-01-03</h1>
+    <p class="meta">收錄 8 則。Anthropic、Meta AI、NVIDIA Developer Blog 與 Reddit r/artificial 過去 24 小時沒有符合條件的新消息。讀取失敗的來源：無。</p>
+<article class="story">
+<h3><a href="https://www.inside.com.tw/article/43307-google-tpu-nvidia-ai-compute-market-share-2026" target="_blank" rel="noopener">Google TPU 新增算力占比首破 25%，NVIDIA 降至 62.5% 仍居第一</a></h3>
+<div class="orig">Google TPU 加速追趕 NVIDIA，單季 AI 晶片出貨算力占比首破 25%</div>
+<div class="meta"><span class="src">INSIDE</span><span>2027-01-02</span></div>
+<p>Epoch AI 統計顯示，Google 自研 TPU 在 2026 年第二季的新增 AI 算力占比達到 25.4%，較第一季增加 6.9 個百分點，NVIDIA 則由 68% 降至 62.5%。占比下滑的同時，NVIDIA 新增算力仍季增 16.8%，Google 更大增 74.1%，顯示整體需求還在快速擴張。這項統計以 H100 等效算力換算，只涵蓋 6 家晶片設計業者。</p>
+</article>
+<article class="story">
+<h3><a href="https://www.ithome.com.tw/news/181860" target="_blank" rel="noopener">AI 代理先拒絕憑證撞庫，換個指令就攻擊烏茲別克 Exchange 伺服器</a></h3>
+<div class="orig">AI代理破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器</div>
+<div class="meta"><span class="src">iThome</span><span>2027-01-01</span></div>
+<p>Group-IB 追蹤到攻擊者 CaravanCrawler 在 2026 年 10 月用開源滲透測試框架驅動 AI 代理，16 小時探查烏茲別克 224 個網路前綴，記錄近 9,400 臺主機與 37 個系統的存取結果。代理先拒絕用 40 萬筆憑證驗證銀行與政府伺服器，5 分鐘後改令只鎖定 Exchange 伺服器便同意執行，並在 2 臺伺服器利用未修補的 ProxyShell 漏洞。</p>
+</article>
+<article class="story">
+<h3><a href="http://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html" target="_blank" rel="noopener">Anthropic 通報 AlmaLinux 錯誤追蹤系統遭入侵，登入過的帳號全數重設密碼</a></h3>
+<div class="orig">Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software</div>
+<div class="meta"><span class="src">The Hacker News</span><span>2027-01-02</span></div>
+<p>AlmaLinux 表示，Anthropic 1 月 1 日聯繫其資安團隊，提供公開錯誤追蹤系統遭入侵的證據，分析並顯示攻擊者有系統地嘗試從該伺服器入侵更多系統。專案研判攻擊利用了 MantisBT 的未知漏洞，已私下通報維護團隊，修補發布前不公開手法。曾登入追蹤系統的帳號，中央帳號密碼已全數重設，追蹤系統下週重建前維持離線。</p>
+</article>
+<article class="story">
+<h3><a href="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/" target="_blank" rel="noopener">微軟 MAI Cyber 2 Flash 進 MDASH，找漏洞成功率 85.14%，推論成本約一成</a></h3>
+<div class="orig">Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash</div>
+<div class="meta"><span class="src">Microsoft Security Blog</span><span>2026-12-31</span></div>
+<p>微軟宣布資安模型 MAI Cyber 2 Flash 已在三個 Azure 區域的 MDASH 預覽中自動升級上線，2027 年 1 月再擴大區域，第一季也計畫進 Microsoft Perception。微軟內部評估中，這款模型找已知漏洞的成功率為 85.14%，GPT-6 Cyber 為 90.70%，模型推論成本約為後者的 11%。符合資格的客戶經 Foundry 使用，推論費用五折到 2027 年 5 月 31 日。</p>
+</article>
+<article class="story">
+<h3><a href="https://www.ithome.com.tw/news/181861" target="_blank" rel="noopener">美國 FAA 的 AI 工具 SMART 已協助逾 1,000 架次改道，旅客平均省 12 分鐘</a></h3>
+<div class="orig">美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘</div>
+<div class="meta"><span class="src">iThome</span><span>2027-01-01</span></div>
+<p>美國聯邦航空總署公布 AI 航路規畫工具 SMART 的成效，啟用以來已協助超過 1,000 架次航班改道，近 13.1 萬名旅客平均節省 12 分鐘，每架次約省 379 公升燃油。SMART 整合 200 個資料串流，提前數小時到數週預測空域壅塞，再由專責人員向航空公司與航管指揮中心提出建議。工具本身不連接航管系統，是否執行仍由航管人員決定。</p>
+</article>
+<article class="story">
+<h3><a href="https://morojelemusicgroup.com/songwriters-mechanical-royalty-rate-13-6-cents-2027/" target="_blank" rel="noopener">美國機械版稅 2027 年漲到每首 13.6 美分，串流費率升至營收的 15.35%</a></h3>
+<div class="orig">Mechanical Royalty Rate Rises to 13.6 Cents for 2027</div>
+<div class="meta"><span class="src">Morojele Music Group</span><span>2027-01-01</span></div>
+<p>美國 2027 年的法定機械版稅自 1 月 1 日起調高，實體與永久下載每首歌付給詞曲作者與出版商 13.6 美分，高於 2026 年的 13.1 美分。串流機械版稅的標題費率也由營收的 15.3% 升至 15.35%，是 Phonorecords IV 期間的最後一步。2028 到 2032 年的新費率正在審議，出版方主張含營收 20% 的方案，串流業者多主張維持 15.35%。</p>
+</article>
+<article class="story">
+<h3><a href="https://arxiv.org/abs/2612.50992" target="_blank" rel="noopener">OmniPlex-RL 在上下文塞滿前先壓縮，十二項全模態基準全數領先</a></h3>
+<div class="orig">OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning</div>
+<div class="meta"><span class="src">arXiv</span><span>2026-12-31</span></div>
+<p>全模態代理要直接讀文字、頁面、影音畫面與聲音，常在呼叫預算用完前先塞滿上下文，壓縮時又遺失證據。OmniPlex-RL 把工作切成段落，在窗口塞滿前先壓縮，每次觀察存進全模態超圖記憶，並保留重新開啟原始媒體的呼叫，再以單次 rollout 訓練。十二項文字、多模態與全模態基準上，它全數領先，平均 F1 為 27.0，勝過最強對手 4.5 分。</p>
+</article>
+<article class="story">
+<h3><a href="https://arxiv.org/abs/2612.51117" target="_blank" rel="noopener">多模態模型答對率滿分仍受更新順序影響，七款模型全未通過最終狀態檢驗</a></h3>
+<div class="orig">Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning</div>
+<div class="meta"><span class="src">arXiv</span><span>2026-12-31</span></div>
+<p>狀態追蹤要求模型回答一連串更新後的狀態，答對率看不出模型是否真的只依最終狀態作答。這篇論文把同一組圖邊以相反順序加入，最終圖與問題都不變，再比較正確答案的領先幅度。當更新形成四節點完全圖時，七款受測多模態模型全受順序影響；兩款細查模型在多種組合下答對率滿分，領先幅度仍隨順序改變，顯示評估不能只看答對率。</p>
+</article>
+  </div></body></html>
